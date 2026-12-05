@@ -1,0 +1,1 @@
+https://[raw.githubusercontent.com/yessiman81/linky-TIC-ESP32-C3/main/wiki/Home.md](https://raw.githubusercontent.com/yessiman81/linky-TIC-ESP32-C3/main/wiki/Home.md)
